@@ -1,0 +1,23 @@
+# Rust host build outputs
+host/target/
+host/dist/
+host/release/
+
+# MounRiver Studio / GCC build outputs
+firmware/obj/
+firmware/Debug_build/
+firmware/*.elf
+firmware/*.lst
+firmware/*.map
+firmware/*.siz
+*.o
+*.d
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+.vscode/
+.idea/

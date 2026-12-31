@@ -1,0 +1,2 @@
+PCB_Gerber.zip为PCB的生产文件，可直接提交生产
+prj.epro2为立创EDA专业版工程文件，可用于二次修改

@@ -1,0 +1,198 @@
+{
+ "valid": [
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 134217728,
+   "raw_max_addr": 134223728,
+   "raw_bytes": 6000,
+   "pages": 2,
+   "crc32": 3406763312,
+   "first_word": 111,
+   "ota_ver": 2,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_linear.hex",
+   "data_file": "firmware_valid_linear.bin",
+   "data_len": 6144,
+   "data_sha256": "dac8e694900605fa96c54df9369f87f10c94da2cf21acd843c5820b4d2787082"
+  },
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 0,
+   "raw_max_addr": 6000,
+   "raw_bytes": 6000,
+   "pages": 2,
+   "crc32": 2190517576,
+   "first_word": 111,
+   "ota_ver": 2,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_zero_segment.hex",
+   "data_file": "firmware_valid_zero_segment.bin",
+   "data_len": 6144,
+   "data_sha256": "5ede4d9d59d1dfd2326fcdcae55e8803a6656bfcb3981f055e66de8755b774a1"
+  },
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 0,
+   "raw_max_addr": 5000,
+   "raw_bytes": 5000,
+   "pages": 2,
+   "crc32": 417644751,
+   "first_word": 111,
+   "ota_ver": 1,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_zero_plain.hex",
+   "data_file": "firmware_valid_zero_plain.bin",
+   "data_len": 5120,
+   "data_sha256": "af3b9790301d63278d87e8d8aafe5ba85d0bab59fd0c5bdb4452e8e34d18f166"
+  },
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 134217728,
+   "raw_max_addr": 134221824,
+   "raw_bytes": 4096,
+   "pages": 1,
+   "crc32": 22430168,
+   "first_word": 111,
+   "ota_ver": 1,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_min_4k.hex",
+   "data_file": "firmware_valid_min_4k.bin",
+   "data_len": 4096,
+   "data_sha256": "a2837f33588cfc9c12208b3afd7fbbab24fb06d06177c1ba01eae0d91861df58"
+  },
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 134217728,
+   "raw_max_addr": 134283264,
+   "raw_bytes": 65536,
+   "pages": 16,
+   "crc32": 3195040934,
+   "first_word": 111,
+   "ota_ver": 3,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_max_64k.hex",
+   "data_file": "firmware_valid_max_64k.bin",
+   "data_len": 65536,
+   "data_sha256": "f2ce95871af8bde73984881b8b12ddb0acfc8c799f833e7afa7c77540a8515aa"
+  },
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 134217728,
+   "raw_max_addr": 134226944,
+   "raw_bytes": 9216,
+   "pages": 3,
+   "crc32": 77389899,
+   "first_word": 111,
+   "ota_ver": 2,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_sparse.hex",
+   "data_file": "firmware_valid_sparse.bin",
+   "data_len": 9216,
+   "data_sha256": "93db5d7c0355184b05280de32d4489819f2cbc3bf59f8f2eeca48c67f9c9a974"
+  },
+  {
+   "base_addr": 134217728,
+   "raw_min_addr": 134217728,
+   "raw_max_addr": 134223728,
+   "raw_bytes": 6000,
+   "pages": 2,
+   "crc32": 1017277206,
+   "first_word": 111,
+   "ota_ver": 2,
+   "ota_chip_tag": 775,
+   "ota_max_kb": 64,
+   "file": "firmware_valid_dupes_ignored.hex",
+   "data_file": "firmware_valid_dupes_ignored.bin",
+   "data_len": 6144,
+   "data_sha256": "5fdf87b8315cd4476d16b9d27c01196dd552de75318c1484021c3e6c443b4782"
+  }
+ ],
+ "invalid": [
+  {
+   "file": "firmware_err_missing_colon.hex",
+   "error": "第 1 行不是有效的 Intel HEX 记录（缺少 ':'）"
+  },
+  {
+   "file": "firmware_err_line_length.hex",
+   "error": "第 258 行长度异常"
+  },
+  {
+   "file": "firmware_err_bad_hex.hex",
+   "error": "第 258 行包含非法十六进制字符"
+  },
+  {
+   "file": "firmware_err_data_length.hex",
+   "error": "第 258 行数据长度与声明不符"
+  },
+  {
+   "file": "firmware_err_checksum.hex",
+   "error": "第 3 行校验和错误"
+  },
+  {
+   "file": "firmware_err_unsupported_type.hex",
+   "error": "第 258 行存在不支持的记录类型 0x06"
+  },
+  {
+   "file": "firmware_err_ext_linear_len.hex",
+   "error": "第 258 行扩展线性地址记录长度错误"
+  },
+  {
+   "file": "firmware_err_ext_segment_len.hex",
+   "error": "第 258 行扩展段地址记录长度错误"
+  },
+  {
+   "file": "firmware_err_no_eof.hex",
+   "error": "HEX 文件缺少 EOF 结束记录 (:00000001FF)"
+  },
+  {
+   "file": "firmware_err_empty.hex",
+   "error": "HEX 文件不包含任何固件数据"
+  },
+  {
+   "file": "firmware_err_out_of_range_high.hex",
+   "error": "地址越界：0x0800FFF0..0x0801000F （仅允许 0x00000000..0x0000FFFF 或 0x08000000..0x0800FFFF 的 64 KB 应用区）"
+  },
+  {
+   "file": "firmware_err_out_of_range_low.hex",
+   "error": "地址越界：0x0000FFF0..0x0001000F （仅允许 0x00000000..0x0000FFFF 或 0x08000000..0x0800FFFF 的 64 KB 应用区）"
+  },
+  {
+   "file": "firmware_err_mixed_range.hex",
+   "error": "地址越界：0x00000000..0x0800003F （仅允许 0x00000000..0x0000FFFF 或 0x08000000..0x0800FFFF 的 64 KB 应用区）"
+  },
+  {
+   "file": "firmware_err_bad_first_word.hex",
+   "error": "首字 0x12345678 不是有效的 RISC-V JAL 入口指令 (opcode 0x6F)，请确认这是 CH32V307 应用固件"
+  },
+  {
+   "file": "firmware_err_missing_marker.hex",
+   "error": "固件缺少有效的 O1C_OTA1 合法性标记！该文件可能是旧版固件、未包含 fw_update.c 或非本机固件，已禁止下发以防变砖/循环重启。"
+  },
+  {
+   "file": "firmware_err_marker_bad_crc.hex",
+   "error": "固件缺少有效的 O1C_OTA1 合法性标记！该文件可能是旧版固件、未包含 fw_update.c 或非本机固件，已禁止下发以防变砖/循环重启。"
+  },
+  {
+   "file": "firmware_err_marker_bad_version.hex",
+   "error": "固件 OTA 标记版本无效：0"
+  },
+  {
+   "file": "firmware_err_marker_bad_chip.hex",
+   "error": "芯片代号不匹配：0x0306（需要 0x0307 CH32V307）"
+  },
+  {
+   "file": "firmware_err_marker_bad_max_kb.hex",
+   "error": "固件分区上限不匹配：32 KB（需要 64 KB）"
+  },
+  {
+   "file": "firmware_err_truncated_marker.hex",
+   "error": "固件缺少有效的 O1C_OTA1 合法性标记！该文件可能是旧版固件、未包含 fw_update.c 或非本机固件，已禁止下发以防变砖/循环重启。"
+  }
+ ]
+}
